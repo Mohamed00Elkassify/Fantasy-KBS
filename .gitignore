@@ -1,0 +1,16 @@
+# secrets - NEVER commit these
+.env
+*.credentials
+Neo4j-*.txt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
